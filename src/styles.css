@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background: #111827;
+  color: white;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #1f2937;
+  padding: 24px;
+}
+
+.sidebar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.project-row {
+  display: flex;
+  gap: 8px;
+}
+
+.project-btn {
+  flex: 1;
+  background: #374151;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.project-btn.active {
+  background: #2563eb;
+}
+
+.delete-project {
+  width: 40px;
+  border-radius: 8px;
+  background: #ef4444;
+  color: white;
+}
